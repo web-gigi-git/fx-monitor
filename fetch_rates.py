@@ -7,7 +7,7 @@ logging.basicConfig(
     format="%(asctime)s %(levelname)s %(message)s",
 )
 
-URL = "https://api.frankfurter.dev/v1/latestt"
+URL = "https://api.frankfurter.dev/v1/latest"
 PARAMS = {"base":"EUR","symbols":"USD,GBP"}
 
 def fetch_rates():
